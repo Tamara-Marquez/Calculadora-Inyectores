@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilo.css">
+    <script src="index.js" defer></script>
+    <link rel="icon" href="auto.png">
+    <title>Proyecto Inyección</title>
+</head>
+<body>
+
+<div class="container">
+    <h1>Proyecto Inyección</h1>
+    <label class="label" for="opcion">¿Qué desea calcular?</label>
+    <select id="opcion">
+        <option class="label-option" value="0">Elegir opción</option>
+        <option class="label-option" value="1">Potencia estimada según inyectores</option>
+        <option  class="label-option" value="2">Inyectores requeridos para potencia deseada</option>
+    </select>
+
+<div  class="input" id="input-fields">
+</div>
+
+<button class="btn" onclick="calcular()">Calcular</button>
+    <div class="result" id="result"></div>
+</div>
+</body>
+</html>
